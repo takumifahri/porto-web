@@ -9,7 +9,7 @@ export default function Header() {
       </div>
       
       {/* Bagian kanan (hijau) dengan navbar */}
-      <div className="w-full md:w-1/2 bg-green-400 p-6 md:px-12 flex justify-end items-center">
+      <div className="w-full md:w-1/2 bg-green-400 p-6 md:px-12 flex justify-center lg:justify-end lg:items-center">
         <nav>
           <ul className="flex space-x-6">
             <li><Link href="/" className="font-medium hover:text-white hover:font-bold active:text-white">Home</Link></li>
