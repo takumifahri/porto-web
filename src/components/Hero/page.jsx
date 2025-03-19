@@ -1,6 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
-import profilePicture from "@/assets/img/profile-fix.png";
+import profilePicture from "@/assets/img/profile.png";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 // import filePDF from "@/assets/pdf/resume.pdf"
