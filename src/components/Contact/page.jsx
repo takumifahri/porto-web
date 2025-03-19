@@ -1,7 +1,7 @@
 export default function Contact(){
     return(
         <>
-            <section className="bg-gray-900 text-white py-12 px-6 md:px-16 lg:px-28">
+            <section className="bg-gray-900 text-white py-12 px-6 md:px-16 lg:px-28" id="contact">
                 <h3 className="text-3xl font-bold mb-8">Contact Us</h3>
                 <p className="text-gray-400 mb-8 max-w-md">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.

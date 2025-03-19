@@ -14,7 +14,7 @@ export default function Header() {
           <ul className="flex space-x-6">
             <li><Link href="/" className="font-medium hover:text-white hover:font-bold active:text-white">Home</Link></li>
             <li><a href="#projects" className="font-medium hover:text-white hover:font-bold active:text-white">Project</a></li>
-            <li><Link href="/contact" className="font-medium hover:text-white hover:font-bold active:text-white">Contact Me</Link></li>
+            <li><Link href="#contact" className="font-medium hover:text-white hover:font-bold active:text-white">Contact Me</Link></li>
           </ul>
         </nav>
       </div>
