@@ -73,7 +73,7 @@ export default function Hero() {
                         animate="visible"
                         variants={slideUp}
                     >
-                        Halo! Saya Fahri, seorang software engineer yang sedang menempuh pendidikan di IPB university di bidang Manajemen Informatika! Software Engineering yang saya lakukan saat ini adalah web design, struktur web serta development web! Bisa kalian check hasil hasil project saya saat ini, dan juga saya pengalaman pada organisasi!
+                        Hello! I am Fahri, a software engineer currently studying at IPB University in the field of Informatics Management! The software engineering I am currently doing includes web design, web structure, and web development! You can check out my current project results, and I also have experience in organizations!
                     </motion.p>
                     <motion.a 
                         href='/pdf/resume.pdf'
