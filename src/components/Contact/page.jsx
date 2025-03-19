@@ -7,7 +7,7 @@ export default function Contact(){
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
                 </p>
                 
-                <div className="flex justify-between md:flex-row space-y-8 md:space-y-0 md:space-x-12">
+                <div className="flex flex-col md:flex-row space-y-8 md:space-y-0 md:space-x-12">
                     <div className="w-full md:w-1/2">
                         <form className="space-y-6">
                             <div>
