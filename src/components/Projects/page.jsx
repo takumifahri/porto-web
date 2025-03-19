@@ -50,14 +50,14 @@ export default function Projects() {
     ];
 
     return (
-        <section className="bg-gray-900 text-white py-12 px-6 md:px-16 lg:px-28">
+        <section className="bg-gray-900 text-white py-12 px-6 md:px-16 lg:px-28" id="projects">
           <h2 className="text-2xl font-bold mb-8 flex items-center">
             <span className="w-8 h-1 bg-green-400 inline-block mr-4"></span>
             MY EXPERIENCE
           </h2>
           <h3 className="text-3xl font-bold mb-8">Project</h3>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {projects.map((project, index) => (
               <ProjectCard key={index} {...project} />
             ))}

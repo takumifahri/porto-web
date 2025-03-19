@@ -128,7 +128,7 @@ export default function Services() {
         <section className="bg-green-400 text-gray-900 py-12 px-6 md:px-16 lg:px-28 overflow-hidden">
             <div className="container mx-auto">
                 <div className="flex flex-col md:flex-row gap-8">
-                    <div className="title-text md:w-1/3">
+                    <div className="title-text md:mt-5 lg:mt-10 md:w-1/3">
                         <motion.div {...titleAnimation}>
                             <h3 className="text-3xl font-bold mb-6">My Offer</h3>
                             <p className="text-gray-800 mb-8 max-w-md">

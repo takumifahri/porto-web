@@ -75,7 +75,9 @@ export default function Hero() {
                     >
                         Halo! Saya Fahri, seorang software engineer yang sedang menempuh pendidikan di IPB university di bidang Manajemen Informatika! Software Engineering yang saya lakukan saat ini adalah web design, struktur web serta development web! Bisa kalian check hasil hasil project saya saat ini, dan juga saya pengalaman pada organisasi!
                     </motion.p>
-                    <motion.button 
+                    <motion.a 
+                        href="/path/to/your/cv.pdf" 
+                        download="Fahri_Radiansyah_CV.pdf"
                         className="flex items-center space-x-2 bg-transparent hover:bg-green-500 text-green-400 hover:text-white border border-green-400 hover:border-transparent rounded px-4 py-2 transition duration-300 ease-in-out w-fit"
                         variants={buttonAnimation}
                         whileHover="hover"
@@ -85,7 +87,7 @@ export default function Hero() {
                         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
                             <path fillRule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clipRule="evenodd" />
                         </svg>
-                    </motion.button>
+                    </motion.a>
                 </div>
                 <div className="w-full md:w-1/2 bg-green-400 flex justify-center items-center p-4 md:p-6 lg:p-12">
                     <motion.div 
