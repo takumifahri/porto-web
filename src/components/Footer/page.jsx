@@ -10,7 +10,7 @@ export default function Footer(){
                     MY PORTOFOLIO.
                 </p>
                 <p className="text-base md:text-lg lg:text-xl max-w-lg">
-                    For Business inquiry please send email to loremipsum@gmail.com
+                    For Business inquiry please send email to fahri.radiansyah@gmail.com
                 </p>
                 <div className="icons-icons flex gap-5 md:gap-8 text-xl md:text-2xl">
                     <Link href={'https://twitter.com'} className="hover:text-green-400 transition-colors">
