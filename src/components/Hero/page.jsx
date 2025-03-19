@@ -3,7 +3,7 @@ import Image from "next/image"
 import profilePicture from "@/assets/img/profile-fix.png";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import filePDF from "@/assets/pdf/resume.pdf"
+// import filePDF from "@/assets/pdf/resume.pdf"
 export default function Hero() {
     const [isMobile, setIsMobile] = useState(false);
 
@@ -76,7 +76,7 @@ export default function Hero() {
                         Halo! Saya Fahri, seorang software engineer yang sedang menempuh pendidikan di IPB university di bidang Manajemen Informatika! Software Engineering yang saya lakukan saat ini adalah web design, struktur web serta development web! Bisa kalian check hasil hasil project saya saat ini, dan juga saya pengalaman pada organisasi!
                     </motion.p>
                     <motion.a 
-                        href={filePDF}
+                        href='/pdf/resume.pdf'
                         download="resume.pdf"
                         className="flex items-center space-x-2 bg-transparent hover:bg-green-500 text-green-400 hover:text-white border border-green-400 hover:border-transparent rounded px-4 py-2 transition duration-300 ease-in-out w-fit"
                         variants={buttonAnimation}
