@@ -102,7 +102,7 @@ export default function Hero() {
                                 variants={slideIn}
                             >
                                 <Image 
-                                    src={profilePicture} 
+                                    src="https://static.vecteezy.com/system/resources/previews/025/463/773/original/hacker-logo-design-a-mysterious-and-dangerous-hacker-illustration-vector.jpg" 
                                     alt="Fahri Radiansyah" 
                                     width={isMobile ? 220 : 350}
                                     height={isMobile ? 300 : 480}
