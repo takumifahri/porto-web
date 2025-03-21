@@ -3,6 +3,7 @@ import Image from "next/image"
 import profilePicture from "@/assets/img/profile.png";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import download from '@/assets/img/download.jpeg'
 // import filePDF from "@/assets/pdf/resume.pdf"
 export default function Hero() {
     const [isMobile, setIsMobile] = useState(false);
@@ -91,7 +92,7 @@ export default function Hero() {
                 </div>
                 <div className="w-full md:w-1/2 bg-green-400 flex justify-center items-center p-4 md:p-6 lg:p-12">
                     <motion.div 
-                        className="rounded-xl bg-gray-900 p-2 md:p-4 max-w-xs md:max-w-md lg:max-w-lg"
+                        className="rounded-xl bg-white p-2 md:p-4 max-w-xs md:max-w-md lg:max-w-lg"
                         whileHover={{ scale: 1.02 }}
                         transition={{ duration: 0.3 }}
                     >
@@ -102,13 +103,13 @@ export default function Hero() {
                                 variants={slideIn}
                             >
                                 <Image 
-                                    src="https://static.vecteezy.com/system/resources/previews/025/463/773/original/hacker-logo-design-a-mysterious-and-dangerous-hacker-illustration-vector.jpg" 
+                                    src={download}
                                     alt="Fahri Radiansyah" 
                                     width={isMobile ? 220 : 350}
                                     height={isMobile ? 300 : 480}
                                     className="rounded-xl object-cover"
                                     sizes="(max-width: 768px) 220px, (max-width: 1024px) 300px, 350px"
-                                    priority
+                                    // priority
                                 />
                             </motion.div>
                         </div>

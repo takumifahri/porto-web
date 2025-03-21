@@ -2,7 +2,7 @@ import Image, { StaticImageData } from "next/image";
 import DPKPP from '@/assets/img/DPKPP.jpg';
 import HeyCow from '@/assets/heycow.svg';
 import Jurnalisa from '@/assets/img/Jurnalisa.png';
-
+import JrKonveksi from '@/assets/img/API Devs.jpg'
 export default function Projects() {
     const ProjectCard = ({ title, image, period, type }) => {
         return (
@@ -46,6 +46,12 @@ export default function Projects() {
           image: Jurnalisa, 
           period: "Jan 2024 - May 2024", 
           type: "UI/UX Slice" 
+        },
+        { 
+          title: "Project JrKonveksi", 
+          image: JrKonveksi, 
+          period: "Jan 2025 - Present", 
+          type: "API Developer" 
         }
     ];
 
