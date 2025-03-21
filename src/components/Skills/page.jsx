@@ -78,7 +78,7 @@ export default function Skills() {
         
         {/* Bagian kanan: Skills */}
         <div className="w-full md:w-1/2">
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-10">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
             {skills.map((skill, index) => (
               <SkillIcon key={index} name={skill.name} icon={skill.icon} />
             ))}
