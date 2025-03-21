@@ -3,7 +3,7 @@ import Image from "next/image"
 import profilePicture from "@/assets/img/profile.png";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import download from '@/assets/img/download.jpeg'
+import download from '@/assets/img/download-removebg-preview.png'
 // import filePDF from "@/assets/pdf/resume.pdf"
 export default function Hero() {
     const [isMobile, setIsMobile] = useState(false);
@@ -92,7 +92,7 @@ export default function Hero() {
                 </div>
                 <div className="w-full md:w-1/2 bg-green-400 flex justify-center items-center p-4 md:p-6 lg:p-12">
                     <motion.div 
-                        className="rounded-xl bg-white p-2 md:p-4 max-w-xs md:max-w-md lg:max-w-lg"
+                        className="rounded-xl bg-gray-900 p-2 md:p-4 max-w-xs md:max-w-md lg:max-w-lg"
                         whileHover={{ scale: 1.02 }}
                         transition={{ duration: 0.3 }}
                     >
